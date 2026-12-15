@@ -261,3 +261,4 @@ Multi-city, sampling campaigns, richer media, partnerships (delivery / ride-hail
 ## 16. Companion artifacts
 
 - **Miro user journey board** — end-to-end Explorer journey with six phases (Orient → Discover → Evaluate → Visit → Contribute → Stay engaged), steps, thoughts/feelings, pain points, and Ethiopia-specific opportunities. Board: [MinAle User Journey — Ethiopia Discovery](https://miro.com/app/board/uXjVEC4LMpc=/).
+- **Figma UI demo** — mobile screens for Home, Map, Place Detail, Messages, and Me with MinAle tokens/components. File: [MinAle UI Demo — Ethiopia Discovery](https://www.figma.com/design/Nefv7r3XHqObpYGQHqVBoS).
